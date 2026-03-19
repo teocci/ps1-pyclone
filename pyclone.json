@@ -1,0 +1,26 @@
+{
+    // .pyclone.json — Drop this in your project root for custom exclusions
+    // Auto-discovered by pyclone when no -ConfigFile is specified
+
+    // Additional directory names to exclude (exact match, case-insensitive)
+    "excludeDirs": [
+        "data",
+        "logs",
+        "tmp",
+        ".secrets"
+    ],
+
+    // Additional file glob patterns to exclude
+    "excludeFiles": [
+        "*.sqlite3",
+        "*.db",
+        ".env.local",
+        ".env.production",
+        "secrets.*"
+    ],
+
+    // Additional directory name patterns (wildcards)
+    "excludeDirPatterns": [
+        "*.cache"
+    ]
+}

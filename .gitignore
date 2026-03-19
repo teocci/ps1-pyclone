@@ -1,0 +1,73 @@
+# ─────────────────────────────────────────────
+# pyclone — Repository .gitignore
+# ─────────────────────────────────────────────
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+sdist/
+wheels/
+.eggs/
+
+# ── Virtual Environments ──
+.venv/
+venv/
+env/
+.env/
+ENV/
+.virtualenv/
+virtualenv/
+conda-env/
+.conda/
+
+# ── Testing & Coverage ──
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+coverage.json
+*.prof
+*.lprof
+
+# ── IDE & Editors ──
+.idea/
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.temp
+
+# ── OS Junk ──
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+
+# ── Node (if mixed tooling) ──
+node_modules/
+.next/
+.nuxt/
+
+# ── Logs ──
+*.log
+
+# ── pyclone runtime outputs ──
+# Don't commit copy logs or test output dirs
+copy.log
+test-output/
